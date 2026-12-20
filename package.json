@@ -12,6 +12,7 @@
     "start:web": "node local/web.mjs",
     "qa:shortcuts": "node tests/shortcuts.mjs",
     "qa:web": "node tests/web.mjs",
+    "qa:public": "node tests/public.mjs",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "start": "node local/server.mjs",

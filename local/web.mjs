@@ -8,6 +8,7 @@ const types = {
   json: "application/json; charset=utf-8",
   mp3: "audio/mpeg",
   webp: "image/webp",
+  jpg: "image/jpeg",
   svg: "image/svg+xml",
   woff: "font/woff",
   woff2: "font/woff2",

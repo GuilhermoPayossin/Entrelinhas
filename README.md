@@ -4,7 +4,7 @@ Escolha dois heróis de Deadlock e ouça o que eles conversam antes da partida. 
 
 [![Prata e Mortícia no player do Entrelinhas](docs/preview.jpg)](https://github.com/GuilhermoPayossin/Entrelinhas/raw/refs/heads/main/docs/Entrelinhas.mp4)
 
-[Assistir à demonstração de 31 segundos](https://github.com/GuilhermoPayossin/Entrelinhas/raw/refs/heads/main/docs/Entrelinhas.mp4) · [Bastidores da gravação](docs/filme.md) · [Publicação na Azure](PUBLICAR.md)
+[Abrir o Entrelinhas](https://thankful-flower-025085210.4.azurestaticapps.net/) · [Assistir à demonstração de 31 segundos](https://github.com/GuilhermoPayossin/Entrelinhas/raw/refs/heads/main/docs/Entrelinhas.mp4) · [Bastidores da gravação](docs/filme.md) · [Publicação na Azure](PUBLICAR.md)
 
 O player foi escrito em React e TypeScript. Um analisador da Web Audio API mede a energia da fala e controla o movimento do retrato. O progresso usa o relógio do áudio em reprodução. Clicar no nome de um dos heróis mantém esse herói na seleção, pronto para a próxima dupla.
 
@@ -22,7 +22,7 @@ npm start
 
 Abra [a seleção local](http://127.0.0.1:4186/). Para trabalhar na interface com recarga automática, use `npm run dev`. Para compilar e checar os tipos sem instalar o jogo, bastam `npm ci` e `npm run build`. Essa compilação sem os recursos locais serve para desenvolvimento.
 
-O repositório inclui o código, a revisão de legendas, as ferramentas de preparação, os testes e o vídeo. O acervo de vozes, música, artes e modelos originais fica fora do Git. As origens das imagens estão no [inventário](licenses/wiki-assets.json). O acesso à edição completa na Azure é restrito.
+O repositório inclui o código, a revisão de legendas, as ferramentas de preparação, os testes e o vídeo. O acervo de vozes, música, artes e modelos originais fica fora do Git. As origens das imagens estão no [inventário](licenses/wiki-assets.json). A edição publicada funciona no navegador, sem conta, convite ou instalação do jogo.
 
 ## Edição web independente
 

@@ -175,34 +175,11 @@ const html = readFileSync(join(dist, "index.html"), "utf8").replace(
   '<html data-archive="web" lang=',
 );
 writeFileSync(join(out, "index.html"), html);
-writeFileSync(
+copyFileSync(
+  join(base, "tools/staticwebapp.config.json"),
   join(out, "staticwebapp.config.json"),
-  JSON.stringify(
-    {
-      routes: [
-        {
-          route: "/audio/*",
-          allowedRoles: ["entrelinhas_owner"],
-          headers: { "Cache-Control": "private, max-age=3600" },
-        },
-        {
-          route: "/*",
-          allowedRoles: ["entrelinhas_owner"],
-          headers: { "Cache-Control": "private, no-cache" },
-        },
-      ],
-      responseOverrides: {
-        401: {
-          redirect: "/.auth/login/github?post_login_redirect_uri=.referrer",
-          statusCode: 302,
-        },
-      },
-      mimeTypes: { ".mp3": "audio/mpeg", ".webp": "image/webp" },
-    },
-    null,
-    2,
-  ),
 );
+copyFileSync(join(base, "docs/preview.jpg"), join(out, "preview.jpg"));
 const files = readdirSync(out, { recursive: true, withFileTypes: true }).filter(
   (f) => f.isFile(),
 );

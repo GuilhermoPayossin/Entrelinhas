@@ -1,0 +1,39 @@
+{
+  "routes": [
+    {
+      "route": "/audio/*",
+      "allowedRoles": [
+        "anonymous"
+      ],
+      "headers": {
+        "Cache-Control": "public, max-age=3600",
+        "X-Robots-Tag": "noindex, noarchive",
+        "Cross-Origin-Resource-Policy": "same-origin"
+      }
+    },
+    {
+      "route": "/catalog.json",
+      "allowedRoles": [
+        "anonymous"
+      ],
+      "headers": {
+        "Cache-Control": "no-cache",
+        "X-Robots-Tag": "noindex, noarchive",
+        "Cross-Origin-Resource-Policy": "same-origin"
+      }
+    },
+    {
+      "route": "/*",
+      "allowedRoles": [
+        "anonymous"
+      ],
+      "headers": {
+        "Cache-Control": "no-cache"
+      }
+    }
+  ],
+  "mimeTypes": {
+    ".mp3": "audio/mpeg",
+    ".webp": "image/webp"
+  }
+}

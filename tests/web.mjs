@@ -12,7 +12,13 @@ const data = JSON.parse(readFileSync("web/catalog.json", "utf8"));
 const config = JSON.parse(readFileSync("web/staticwebapp.config.json", "utf8"));
 assert.equal(config.routes.at(-1).route, "/*");
 for (const rule of config.routes)
-  assert.deepEqual(rule.allowedRoles, ["entrelinhas_owner"]);
+  assert.deepEqual(rule.allowedRoles, ["anonymous"]);
+assert.equal(config.responseOverrides?.["401"], undefined);
+assert.deepEqual(
+  config,
+  JSON.parse(readFileSync("tools/staticwebapp.config.json", "utf8")),
+);
+assert(existsSync("web/preview.jpg"));
 const lines = Object.values(data).flat();
 for (const l of lines) {
   assert(l.pt && l.en && l.es);

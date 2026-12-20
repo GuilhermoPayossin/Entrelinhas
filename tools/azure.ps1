@@ -14,13 +14,14 @@ $files = @(Get-ChildItem -LiteralPath $web -File -Recurse)
 $size = ($files | Measure-Object -Property Length -Sum).Sum
 if ($files.Count -gt 15000 -or $size -ge 250000000) { throw 'Free plan capacity exceeded.' }
 $config = Get-Content -Raw -LiteralPath (Join-Path $web 'staticwebapp.config.json') | ConvertFrom-Json
-if ($config.routes[-1].route -ne '/*') { throw 'Missing private catch-all rule.' }
+if ($config.routes[-1].route -ne '/*' -or $config.responseOverrides.'401') { throw 'The public site must not redirect visitors to login.' }
+if ((Get-FileHash -LiteralPath (Join-Path $PSScriptRoot 'staticwebapp.config.json')).Hash -ne (Get-FileHash -LiteralPath (Join-Path $web 'staticwebapp.config.json')).Hash) { throw 'Rebuild the web export before deploying.' }
 foreach($route in $config.routes){
-    if (($route.allowedRoles -join ',') -cne 'entrelinhas_owner') { throw 'Only the owner role can access this build.' }
+    if (($route.allowedRoles -join ',') -cne 'anonymous') { throw 'Public access required for all site routes.' }
 }
 foreach ($file in $files) {
     $rel = [IO.Path]::GetRelativePath($web,$file.FullName).Replace('\','/')
-    if ($rel -notmatch '^(?:index\.html|catalog\.json|staticwebapp\.config\.json|(?:sigil|noise)\.svg|assets/(?:[\w-]+\.(?:css|js|woff2?)|credits\.json)|wiki/[\w-]+\.(?:webp|svg)|audio/[a-f0-9]{24}\.mp3)$') { throw "Unexpected file $rel" }
+    if ($rel -notmatch '^(?:index\.html|preview\.jpg|catalog\.json|staticwebapp\.config\.json|(?:sigil|noise)\.svg|assets/(?:[\w-]+\.(?:css|js|woff2?)|credits\.json)|wiki/[\w-]+\.(?:webp|svg)|audio/[a-f0-9]{24}\.mp3)$') { throw "Unexpected file $rel" }
 }
 $catalog = Get-Content -Raw -LiteralPath (Join-Path $web 'catalog.json') | ConvertFrom-Json -AsHashtable
 $clips = 0
@@ -31,7 +32,7 @@ foreach ($scene in $catalog.Values) {
     }
 }
 if ($clips -eq 0 -or $clips -ne @($files | Where-Object Extension -EQ '.mp3').Count) { throw 'Unexpected number of clips' }
-Write-Output "Owner-only preflight passed. $clips clips, $($files.Count) files, $size bytes."
+Write-Output "Public site preflight passed. $clips clips, $($files.Count) files, $size bytes."
 if (!$Deploy) { return }
 if ($SubscriptionId -notmatch '^[a-f0-9-]{36}$' -or $AppName -notmatch '^entrelinhas(-[a-z0-9]+)?$' -or $Group -ne 'RG-Entrelinhas') { throw 'Select the student subscription and a dedicated Entrelinhas resource.' }
 $tool = Join-Path $project '../studio/azure-tools/node_modules/.bin/swa.cmd'
@@ -71,14 +72,23 @@ try {
 # Check anonymous requests without following authentication redirects.
 $handler = [System.Net.Http.HttpClientHandler]::new()
 $handler.AllowAutoRedirect=$false
+$handler.UseCookies=$false
 $client=[System.Net.Http.HttpClient]::new($handler)
 try{
-    foreach ($path in @('/', '/catalog.json', ('/' + $line.audio.Substring(2)))) {
+    $checks = [ordered]@{
+        '/' = 'text/html'
+        '/catalog.json' = 'application/json'
+        '/preview.jpg' = 'image/jpeg'
+        '/wiki/abrams-card.webp' = 'image/webp'
+        ('/' + $line.audio.Substring(2)) = 'audio/mpeg'
+    }
+    foreach ($path in $checks.Keys) {
         $response=$client.GetAsync("https://$hostName$path").GetAwaiter().GetResult()
         try {
             $code=[int]$response.StatusCode
-            if($code -notin @(302,401,403)) {throw "Anonymous request returned HTTP $code. Check access rules immediately."}
-            Write-Output "Anonymous HTTP $code"
+            $mime=$response.Content.Headers.ContentType.MediaType
+            if($code -ne 200 -or $mime -ne $checks[$path]) { throw "Unexpected anonymous response for $path (HTTP $code, $mime)." }
+            Write-Output "Public $path HTTP $code ($mime)"
         } finally { $response.Dispose() }
     }
 } finally { $client.Dispose() }
