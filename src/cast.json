@@ -1,0 +1,222 @@
+{
+  "abrams": {
+    "name": "Abrams",
+    "voice": "atlas",
+    "hue": "#9dcef9"
+  },
+  "apollo": {
+    "name": "Apollo",
+    "voice": "fencer",
+    "hue": "#f7926b"
+  },
+  "baba": {
+    "name": "Baba",
+    "voice": "baba",
+    "hue": "#b9de97"
+  },
+  "bebop": {
+    "name": "Bebop",
+    "voice": "bebop",
+    "hue": "#f99865"
+  },
+  "billy": {
+    "name": "Billy",
+    "voice": "punkgoat",
+    "hue": "#d7e78e"
+  },
+  "calico": {
+    "name": "Calico",
+    "voice": "nano",
+    "hue": "#b69ce6"
+  },
+  "celeste": {
+    "name": "Celeste",
+    "voice": "unicorn",
+    "hue": "#e2a4ed"
+  },
+  "danny": {
+    "name": "Deadman Danny",
+    "voice": "deadpack",
+    "hue": "#ffab71"
+  },
+  "doorman": {
+    "name": "The Doorman",
+    "voice": "doorman",
+    "hue": "#f2bd7f"
+  },
+  "drifter": {
+    "name": "Drifter",
+    "voice": "drifter",
+    "hue": "#ee7160"
+  },
+  "dynamo": {
+    "name": "Dynamo",
+    "voice": "dynamo",
+    "hue": "#83daf7"
+  },
+  "graves": {
+    "name": "Graves",
+    "voice": "necro",
+    "hue": "#b8abec"
+  },
+  "talon": {
+    "name": "Grey Talon",
+    "voice": "orion",
+    "hue": "#f0c185"
+  },
+  "haze": {
+    "name": "Haze",
+    "voice": "haze",
+    "hue": "#9a9adf"
+  },
+  "holliday": {
+    "name": "Holliday",
+    "voice": "astro",
+    "hue": "#f29d62"
+  },
+  "infernus": {
+    "name": "Infernus",
+    "voice": "inferno",
+    "hue": "#f87651"
+  },
+  "ivy": {
+    "name": "Ivy",
+    "voice": "tengu",
+    "hue": "#bfd8ae"
+  },
+  "kelvin": {
+    "name": "Kelvin",
+    "voice": "kelvin",
+    "hue": "#88d7ff"
+  },
+  "geist": {
+    "name": "Lady Geist",
+    "voice": "ghost",
+    "hue": "#a6e9be"
+  },
+  "lash": {
+    "name": "Lash",
+    "voice": "lash",
+    "hue": "#efb084"
+  },
+  "mcginnis": {
+    "name": "McGinnis",
+    "voice": "forge",
+    "hue": "#86bee9"
+  },
+  "mina": {
+    "name": "Mina",
+    "voice": "vampirebat",
+    "hue": "#fa9be4"
+  },
+  "mirage": {
+    "name": "Mirage",
+    "voice": "mirage",
+    "hue": "#d2c890"
+  },
+  "krill": {
+    "name": "Mo & Krill",
+    "voice": "krill",
+    "hue": "#f1b78d"
+  },
+  "harrow": {
+    "name": "Nurse Harrow",
+    "voice": "nurse",
+    "hue": "#e2a598"
+  },
+  "paige": {
+    "name": "Paige",
+    "voice": "bookworm",
+    "hue": "#e7bb61"
+  },
+  "paradox": {
+    "name": "Paradox",
+    "voice": "chrono",
+    "hue": "#82c1e0"
+  },
+  "pocket": {
+    "name": "Pocket",
+    "voice": "synth",
+    "hue": "#f9ad64"
+  },
+  "ratking": {
+    "name": "Rat King",
+    "voice": "ratking",
+    "hue": "#e2c695"
+  },
+  "rem": {
+    "name": "Rem",
+    "voice": "familiar",
+    "hue": "#b496fb"
+  },
+  "seven": {
+    "name": "Seven",
+    "voice": "gigawatt",
+    "hue": "#fdad58"
+  },
+  "shiv": {
+    "name": "Shiv",
+    "voice": "shiv",
+    "hue": "#f38a65"
+  },
+  "silver": {
+    "name": "Silver",
+    "voice": "werewolf",
+    "hue": "#c1ceea"
+  },
+  "sinclair": {
+    "name": "Sinclair",
+    "voice": "magician",
+    "hue": "#beb0e6"
+  },
+  "solomon": {
+    "name": "Solomon",
+    "voice": "chessmaster",
+    "hue": "#b6ddee"
+  },
+  "venator": {
+    "name": "Venator",
+    "voice": "priest",
+    "hue": "#e0a870"
+  },
+  "victor": {
+    "name": "Victor",
+    "voice": "frank",
+    "hue": "#b69be3"
+  },
+  "vindicta": {
+    "name": "Vindicta",
+    "voice": "hornet",
+    "hue": "#86bdff"
+  },
+  "violet": {
+    "name": "Violet",
+    "voice": "artist",
+    "hue": "#fca3bf"
+  },
+  "viscous": {
+    "name": "Viscous",
+    "voice": "viscous",
+    "hue": "#92e485"
+  },
+  "vyper": {
+    "name": "Vyper",
+    "voice": "viper",
+    "hue": "#c5df7c"
+  },
+  "warden": {
+    "name": "Warden",
+    "voice": "warden",
+    "hue": "#96aace"
+  },
+  "wraith": {
+    "name": "Wraith",
+    "voice": "wraith",
+    "hue": "#ff9b9d"
+  },
+  "yamato": {
+    "name": "Yamato",
+    "voice": "yamato",
+    "hue": "#bbb4fe"
+  }
+}

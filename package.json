@@ -1,0 +1,49 @@
+{
+  "name": "entrelinhas",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "assets": "node tools/roster/wiki.mjs && node tools/roster/names.mjs",
+    "film:capture": "node tools/film/capture.mjs",
+    "film:cut": "node tools/film/cut.mjs",
+    "dev": "vite",
+    "build:web": "npm run build && node tools/standalone.mjs",
+    "start:web": "node local/web.mjs",
+    "qa:shortcuts": "node tests/shortcuts.mjs",
+    "qa:web": "node tests/web.mjs",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "start": "node local/server.mjs",
+    "qa": "node tests/qa.mjs",
+    "qa:abrams": "node tests/abrams.mjs",
+    "render:abrams": "node tools/abrams/render.mjs",
+    "qa:selection": "node tests/selection.mjs",
+    "qa:translations": "node tests/translations.mjs",
+    "qa:locale": "node tests/locale.mjs",
+    "qa:roster": "node tests/roster.mjs",
+    "qa:audio": "node tests/decode.mjs",
+    "render:roster": "node tools/roster/run.mjs --final"
+  },
+  "dependencies": {
+    "@fontsource-variable/fraunces": "^5.2.0",
+    "@fontsource-variable/jost": "^5.2.0",
+    "@fontsource/anton": "^5.2.0",
+    "@fontsource/berkshire-swash": "^5.2.0",
+    "@fontsource/rye": "^5.2.0",
+    "@fontsource/yesteryear": "^5.2.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@types/three": "^0.187.0",
+    "gltf-validator": "^2.0.0-dev.3.10",
+    "playwright": "^1.56.0",
+    "prettier": "^3.6.0",
+    "typescript": "^5.8.2",
+    "vite": "^8.0.0",
+    "three": "^0.187.0"
+  }
+}

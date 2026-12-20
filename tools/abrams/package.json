@@ -1,0 +1,7 @@
+{
+  "name": "entrelinhas-abrams-import",
+  "private": true,
+  "dependencies": {
+    "sharp": "0.35.6"
+  }
+}

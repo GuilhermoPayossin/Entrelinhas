@@ -1,0 +1,938 @@
+[
+  {
+    "code": "PT001",
+    "id": "match_start_necro_dynamo_convo03",
+    "turn": 4,
+    "who": "graves",
+    "original": "Você é amiga dos meus pais?",
+    "pt": "Você é amigo dos meus pais?"
+  },
+  {
+    "code": "PT002",
+    "id": "match_start_necro_dynamo_convo03",
+    "turn": 5,
+    "who": "dynamo",
+    "original": "Defina \"amiga\".",
+    "pt": "Defina \"amigo\"."
+  },
+  {
+    "code": "PT003",
+    "id": "match_start_viper_lash_convo03",
+    "turn": 1,
+    "who": "vyper",
+    "original": "Você recebeu as cartas que te mandei quando estava preso?",
+    "pt": "Você recebeu as cartas que te mandei quando eu estava presa?"
+  },
+  {
+    "code": "PT004",
+    "id": "match_start_inferno_forge_convo03",
+    "turn": 3,
+    "who": "mcginnis",
+    "original": "Todos precisam de uma arma, elas apenas tornam a sobrevivência em um tiroteio bem mais provável.",
+    "pt": "Ninguém precisa de uma arma. Ela só aumenta muito as suas chances de sobreviver a um tiroteio."
+  },
+  {
+    "code": "PT005",
+    "id": "match_start_ratking_viscous_convo01",
+    "turn": 3,
+    "who": "ratking",
+    "original": "Se tu esfregar essa gosma no meu pelo, eu te mato.",
+    "pt": "Se tu não esfregar essa gosma no meu pelo todo, eu te mato."
+  },
+  {
+    "code": "PT006",
+    "id": "match_start_unicorn_synth_convo03",
+    "turn": 2,
+    "who": "celeste",
+    "original": "Eu vou ser a sua babá.",
+    "pt": "Eu não tô bancando a sua babá."
+  },
+  {
+    "code": "PT007",
+    "id": "match_start_familiar_mirage_convo03",
+    "turn": 4,
+    "who": "mirage",
+    "original": "Ah, ela não é minha animal de estimação. Inclusive, se ela estivesse fora do vaso, provavelmente diria que eu sou prioridade dela.",
+    "pt": "Ah, ela não é meu animal de estimação. Aliás, se estivesse fora da garrafa, provavelmente diria que eu sou propriedade dela."
+  },
+  {
+    "code": "PT008",
+    "id": "match_start_familiar_mirage_convo03",
+    "turn": 5,
+    "who": "rem",
+    "original": "Escravidão é errado.",
+    "pt": "Escravidão é errada."
+  },
+  {
+    "code": "PT009",
+    "id": "match_start_priest_atlas_convo03",
+    "turn": 6,
+    "who": "venator",
+    "original": "Não havia uma maneira de arriscar mais, e Deus nos ajude se tivéssemos fracassado. Não te culpo por não ter tido coragem de fazer o que precisava ser feito, mas durma tranquilo sabendo que o que aconteceu naquela casa é da minha responsabilidade, não sua.",
+    "pt": "Não. Havia uma maneira de arriscar mais, e só Deus sabe o que teria acontecido se falhássemos. Não te culpo por não ter tido coragem de fazer o que precisava ser feito, mas durma tranquilo sabendo que o que aconteceu naquela casa é da minha responsabilidade, não sua."
+  },
+  {
+    "code": "PT010",
+    "id": "match_start_werewolf_gigawatt_convo01",
+    "turn": 2,
+    "who": "silver",
+    "original": "Sete, eu não faço o meu trabalho por senso de justiça, faço pra pagar o aluguel… e, se a gente hoje, isso não vai ser mais problema. Então, acredite, eu não me importo de trabalhar contigo se é pra vencer.",
+    "pt": "Sete, eu não faço o meu trabalho por senso de justiça, faço pra pagar o aluguel… e, se a gente ganhar hoje, isso não vai ser mais problema. Então, acredite, eu não me importo de trabalhar contigo se é pra vencer."
+  },
+  {
+    "code": "PT011",
+    "id": "match_start_viper_astro_convo03",
+    "turn": 1,
+    "who": "holliday",
+    "original": "Você é um criminosa.",
+    "pt": "Você é uma criminosa."
+  },
+  {
+    "code": "PT012",
+    "id": "match_start_viper_astro_convo03",
+    "turn": 6,
+    "who": "vyper",
+    "original": "Você realmente saber ler as pessoas. No começo, fiquei ofendida, mas agora estou impressionada.",
+    "pt": "Você realmente sabe ler as pessoas. No começo, fiquei ofendida, mas agora estou impressionada."
+  },
+  {
+    "code": "PT013",
+    "id": "match_start_haze_tengu_convo02",
+    "turn": 1,
+    "who": "ivy",
+    "original": "Srta. Bruma, acha que eu seria me daria bem na CISO?",
+    "pt": "Srta. Bruma, acha que eu me daria bem na CISO?"
+  },
+  {
+    "code": "PT014",
+    "id": "match_start_yamato_dynamo_convo03",
+    "turn": 4,
+    "who": "yamato",
+    "original": "Muitos.",
+    "pt": "Muito."
+  },
+  {
+    "code": "PT015",
+    "id": "match_start_atlas_viscous_convo02",
+    "turn": 3,
+    "who": "abrams",
+    "original": "Eu socos as pessoas com os meus punhos.",
+    "pt": "Eu soco as pessoas com os meus punhos."
+  },
+  {
+    "code": "PT016",
+    "id": "match_start_baba_haze_convo01",
+    "turn": 3,
+    "who": "baba",
+    "original": "Se os incompetentes federais como você tivesem resolvido isso, eu não precisaria estar aqui. Logo, para onde estão indo os meus impostos?",
+    "pt": "Se os incompetentes federais como você tivessem resolvido isso, eu não precisaria estar aqui. Logo, para onde estão indo os meus impostos?"
+  },
+  {
+    "code": "PT017",
+    "id": "match_start_baba_haze_convo01",
+    "turn": 4,
+    "who": "haze",
+    "original": "Estradas. Serviços sociais. Assassinos internacionais.",
+    "pt": "Estradas. Serviços sociais. Assassinatos internacionais."
+  },
+  {
+    "code": "PT018",
+    "id": "match_start_baba_haze_convo01",
+    "turn": 5,
+    "who": "baba",
+    "original": "Eu quero uma indenização.",
+    "pt": "Quero meu dinheiro de volta."
+  },
+  {
+    "code": "PT019",
+    "id": "match_start_haze_synth_convo01",
+    "turn": 1,
+    "who": "pocket",
+    "original": "Olha, sobre este caso…",
+    "pt": "Olha, sobre esta maleta…"
+  },
+  {
+    "code": "PT021",
+    "id": "match_start_bookworm_orion_convo02",
+    "turn": 4,
+    "who": "talon",
+    "original": "Você tem razão.",
+    "pt": "Foi mesmo."
+  },
+  {
+    "code": "PT022",
+    "id": "match_start_dynamo_gigawatt_convo02",
+    "turn": 3,
+    "who": "seven",
+    "original": "A sua pesquisa sobre os portais astrais abriu caminho para os meus. Nos meus raros momentos de dúvida, às vezes até me pergunto se eu teria me tornado o homem que sou hoje se não fosse por você.",
+    "pt": "A sua pesquisa sobre os portais astrais abriu caminho para a minha. Nos meus raros momentos de dúvida, às vezes até me pergunto se eu teria me tornado o homem que sou hoje se não fosse por você."
+  },
+  {
+    "code": "PT023",
+    "id": "match_start_necro_wraith_convo01",
+    "turn": 9,
+    "who": "wraith",
+    "original": "Tenho um agiota que morreu e preciso saber onde ele guardou a chave reserva do apartamento dele. Você pode me ajudar ou não?",
+    "pt": "Um dos meus agentes de apostas morreu e preciso saber onde ele guardou a chave reserva do apartamento. Você pode me ajudar ou não?"
+  },
+  {
+    "code": "PT025",
+    "id": "match_start_punkgoat_dynamo_convo02",
+    "turn": 2,
+    "who": "dynamo",
+    "original": "Eu ser mais esperto que você não tem nada a ver com o lugar onde leciono. Mas, para deixar claro, o fato de eu ter progredido mais academicamente não significa que eu tenha mais senso comum que você, como demonstrado pela minha condição atual.",
+    "pt": "Eu ser mais esperto que você não tem nada a ver com o lugar onde leciono. Mas, para deixar claro, o fato de eu ter progredido mais academicamente não significa que eu tenha mais bom senso que você, como demonstra a minha condição atual."
+  },
+  {
+    "code": "PT026",
+    "id": "match_start_artist_frank_convo02",
+    "turn": 2,
+    "who": "violet",
+    "original": "Porque eu estou viva?",
+    "pt": "Por que eu estou viva?"
+  },
+  {
+    "code": "PT027",
+    "id": "match_start_astro_mirage_convo01",
+    "turn": 2,
+    "who": "mirage",
+    "original": "Penso que os EUA têm interesse em dinheiro e poder, e os djinss podem oferecer ambos.",
+    "pt": "Penso que os EUA têm interesse em dinheiro e poder, e os djinns podem oferecer ambos."
+  },
+  {
+    "code": "PT028",
+    "id": "match_start_atlas_inferno_convo01",
+    "turn": 1,
+    "who": "abrams",
+    "original": "Ei, Fernão, tente se lembrar de todas as vezes que já eu salvei a sua vida hoje, na próxima vez em que você estiver me servindo aquela bebida boa.",
+    "pt": "Ei, Fernão, da próxima vez que for me servir aquela bebida boa, lembra de quantas vezes eu salvar sua vida hoje."
+  },
+  {
+    "code": "PT029",
+    "id": "match_start_bebop_astro_convo03",
+    "turn": 1,
+    "who": "holliday",
+    "original": "Eu sei que isso vai contra a sua natureza, ou programação, ou seja lá o que for… mas vai ter momentos em que vou precisar que você não dê um soco em alguém logo depois de puxá-la.",
+    "pt": "Eu sei que isso vai contra a sua natureza, ou programação, ou seja lá o que for… mas vai ter hora em que vou precisar que você não dê um soco na pessoa logo depois de puxá-la."
+  },
+  {
+    "code": "PT030",
+    "id": "match_start_bebop_dynamo_convo03",
+    "turn": 6,
+    "who": "bebop",
+    "original": "Gosto de pensar que ela é.",
+    "pt": "Gosto de pensar que ela está."
+  },
+  {
+    "code": "PT031",
+    "id": "match_start_bebop_gigawatt_convo01",
+    "turn": 1,
+    "who": "seven",
+    "original": "O seu apego à pessoa que você cuida te torna fraco, Bebop.",
+    "pt": "Seu apego à pessoa de quem você cuida te torna fraco, Bebop."
+  },
+  {
+    "code": "PT032",
+    "id": "match_start_bebop_hornet_convo02",
+    "turn": 3,
+    "who": "bebop",
+    "original": "Que alguns associados da \"John Hathorne e os Amigos da Humanidade\" têm aparecido mortos.",
+    "pt": "Que alguns associados de John Hathorne e dos Amigos da Humanidade têm aparecido mortos."
+  },
+  {
+    "code": "PT033",
+    "id": "match_start_bebop_hornet_convo02",
+    "turn": 6,
+    "who": "vindicta",
+    "original": "Ah sim, isso foi eu mesma.",
+    "pt": "Ah, sim. Fui eu mesma."
+  },
+  {
+    "code": "PT034",
+    "id": "match_start_chessmaster_kelvin_convo02",
+    "turn": 2,
+    "who": "kelvin",
+    "original": "Pensando nos Apalaches ou as Profundezas.",
+    "pt": "Estou pensando nos Apalaches ou nas Profundezas."
+  },
+  {
+    "code": "PT035",
+    "id": "match_start_chessmaster_viscous_convo02",
+    "turn": 2,
+    "who": "viscous",
+    "original": "Você sabe sobre o Adverśario?",
+    "pt": "Você sabe sobre o Adversário?"
+  },
+  {
+    "code": "PT036",
+    "id": "match_start_drifter_bebop_convo01",
+    "turn": 2,
+    "who": "drifter",
+    "original": "Viajei muito para chegar aqui…Não tive tempo de descansar e nem de fazer uma refeição decente.",
+    "pt": "Viajei muito para chegar aqui… Não tive tempo de descansar nem de fazer uma refeição decente."
+  },
+  {
+    "code": "PT037",
+    "id": "match_start_drifter_bebop_convo02",
+    "turn": 1,
+    "who": "bebop",
+    "original": "Vou atrai-los para perto de você, Andarilho.",
+    "pt": "Vou atraí-los para perto de você, Andarilho."
+  },
+  {
+    "code": "PT038",
+    "id": "match_start_drifter_doorman_convo01",
+    "turn": 4,
+    "who": "doorman",
+    "original": "Não é ótimo quando a vida nos surpeende?",
+    "pt": "Não é ótimo quando a vida nos surpreende?"
+  },
+  {
+    "code": "PT039",
+    "id": "match_start_drifter_krill_convo03",
+    "turn": 6,
+    "who": "drifter",
+    "original": "Não se preocupem, rapazes. Tem gente suficiente pra matar nesta viagem para me preocupar com vocês.",
+    "pt": "Não se preocupem, rapazes. Já tenho gente demais pra matar nesta viagem pra perder tempo com vocês."
+  },
+  {
+    "code": "PT040",
+    "id": "match_start_drifter_priest_convo02",
+    "turn": 1,
+    "who": "drifter",
+    "original": "Perdoa-me Pai, pois eu pecarei.",
+    "pt": "Perdoa-me, Pai, pois eu pecarei."
+  },
+  {
+    "code": "PT041",
+    "id": "match_start_dynamo_haze_convo03",
+    "turn": 3,
+    "who": "dynamo",
+    "original": "Não duvido que você vá aproveitar a oportunidade, mas sim se eu sairei vivo.",
+    "pt": "Sei que você vai aproveitar a oportunidade. Minha preocupação é morrer no processo."
+  },
+  {
+    "code": "PT042",
+    "id": "match_start_dynamo_synth_convo03",
+    "turn": 2,
+    "who": "pocket",
+    "original": "Por que?",
+    "pt": "Por quê?"
+  },
+  {
+    "code": "PT043",
+    "id": "match_start_familiar_orion_convo02",
+    "turn": 1,
+    "who": "rem",
+    "original": "Eu gosto de tirar sonoeca, você gosta?",
+    "pt": "Eu gosto de tirar soneca, você gosta?"
+  },
+  {
+    "code": "PT044",
+    "id": "match_start_fencer_astro_convo03",
+    "turn": 1,
+    "who": "holliday",
+    "original": "Esteja prontro para apunhalar eles quando eu puxar.",
+    "pt": "Esteja pronto pra apunhalar quem eu puxar."
+  },
+  {
+    "code": "PT045",
+    "id": "match_start_fencer_drifter_convo02",
+    "turn": 2,
+    "who": "apollo",
+    "original": "Você vai descobir quando eu usá-la para cortar a sua língua.",
+    "pt": "Você vai descobrir quando eu usá-la para cortar a sua língua."
+  },
+  {
+    "code": "PT046",
+    "id": "match_start_fencer_orion_convo02",
+    "turn": 1,
+    "who": "talon",
+    "original": "O que eu seu pai diria se te visse agora?",
+    "pt": "O que seu pai diria se te visse agora?"
+  },
+  {
+    "code": "PT047",
+    "id": "match_start_fencer_punkgoat_convo03",
+    "turn": 1,
+    "who": "billy",
+    "original": "Ei, Apollo. Eu sei que não concordo com muita coisa, mas só queria dizer que é uma palhaçada deixarem Ixia de fora das Olimpíadas.",
+    "pt": "Ei, Apollo. Eu sei que a gente não concorda em muita coisa, mas só queria dizer que é uma palhaçada deixarem Ixia de fora das Olimpíadas."
+  },
+  {
+    "code": "PT048",
+    "id": "match_start_fencer_viper_convo01",
+    "turn": 5,
+    "who": "vyper",
+    "original": "Não importo que você se faça de difícil, tudo bem.",
+    "pt": "Não me importo que você se faça de difícil, tudo bem."
+  },
+  {
+    "code": "PT049",
+    "id": "match_start_fencer_viper_convo02",
+    "turn": 3,
+    "who": "vyper",
+    "original": "Tô nem aí. Eu quero dinheiro, não de um par intelectual.",
+    "pt": "Tô nem aí. Eu quero dinheiro, não um par intelectual."
+  },
+  {
+    "code": "PT050",
+    "id": "match_start_fencer_werewolf_convo02",
+    "turn": 3,
+    "who": "silver",
+    "original": "Meu Deus, nunca ouvi isso antes. Você é tão espero, aposto que é o queridinho do papai.",
+    "pt": "Meu Deus, nunca ouvi isso antes. Você é tão esperto, aposto que é o queridinho do papai."
+  },
+  {
+    "code": "PT051",
+    "id": "match_start_forge_wraith_convo01",
+    "turn": 5,
+    "who": "wraith",
+    "original": "Imagino que agora não seja o momento certo para pedir que se apresente.",
+    "pt": "Imagino que agora não seja a melhor hora pra pedir que você me apresente a ele."
+  },
+  {
+    "code": "PT052",
+    "id": "match_start_frank_bebop_convo01",
+    "turn": 1,
+    "who": "victor",
+    "original": "Você fala da sua criadora com muito esmero.",
+    "pt": "Você fala da sua criadora com muito carinho."
+  },
+  {
+    "code": "PT053",
+    "id": "match_start_frank_inferno_convo02",
+    "turn": 4,
+    "who": "infernus",
+    "original": "O Hank salvou a minha vida…O mínimo que eu posso fazer é salvar o negócio dele.",
+    "pt": "O Hank salvou a minha vida… O mínimo que eu posso fazer é salvar o negócio dele."
+  },
+  {
+    "code": "PT054",
+    "id": "match_start_ghost_hornet_convo02",
+    "turn": 1,
+    "who": "vindicta",
+    "original": "Inacreditável…Me mataram porque as pessoas pensaram que eu era alguém como você, enquanto você é um verdadeiro monstro e sai por aí se achando o máximo.",
+    "pt": "Inacreditável… Me mataram porque as pessoas pensaram que eu era alguém como você, enquanto você é um verdadeiro monstro e sai por aí se achando o máximo."
+  },
+  {
+    "code": "PT055",
+    "id": "match_start_ghost_krill_convo02",
+    "turn": 3,
+    "who": "krill",
+    "original": "Quem o fez, é um artista nesse ofício.",
+    "pt": "Quem fez esse selo era um verdadeiro artista."
+  },
+  {
+    "code": "PT056",
+    "id": "match_start_ghost_orion_convo03",
+    "turn": 1,
+    "who": "talon",
+    "original": "Sabe, você tem sorte. Se a Sociedade Baxter soubesse do seu acordo com o Promissor, provavelmente teriam te enterrado.",
+    "pt": "Sabe, você tem sorte. Se a Sociedade Baxter soubesse do seu acordo com o Promissor, provavelmente teria te enterrado."
+  },
+  {
+    "code": "PT057",
+    "id": "match_start_ghost_wraith_convo01",
+    "turn": 2,
+    "who": "geist",
+    "original": "Que você é uma nova rica?",
+    "pt": "Que você é uma nova-rica?"
+  },
+  {
+    "code": "PT058",
+    "id": "match_start_gigawatt_hornet_convo01",
+    "turn": 1,
+    "who": "seven",
+    "original": "Olhem para nós. Ambos vítimas do Estado.",
+    "pt": "Olhe para nós. Ambos vítimas do Estado."
+  },
+  {
+    "code": "PT059",
+    "id": "match_start_gigawatt_tengu_convo03",
+    "turn": 3,
+    "who": "seven",
+    "original": "Então observe atentamente Hera… talvez você aprenda alguma coisa.",
+    "pt": "Então observe atentamente, Hera… talvez você aprenda alguma coisa."
+  },
+  {
+    "code": "PT060",
+    "id": "match_start_haze_mirage_convo01",
+    "turn": 2,
+    "who": "haze",
+    "original": "Eu não sou uma política, Miragem, minha aprovação não ajudará nem atrapalhará as chances do djinns comprarem Wyoming.",
+    "pt": "Eu não sou política, Miragem. Minha aprovação não ajudará nem atrapalhará as chances de os djinns comprarem o Wyoming."
+  },
+  {
+    "code": "PT061",
+    "id": "match_start_haze_shiv_convo02",
+    "turn": 2,
+    "who": "shiv",
+    "original": "Não tnho tempo para entrar em detalhes agora, mas se quiser tomar uns drinques mais tarde, posso te contar todos os detalhes macabros.",
+    "pt": "Não tenho tempo para entrar em detalhes agora, mas se quiser tomar uns drinques mais tarde, posso te contar todos os detalhes macabros."
+  },
+  {
+    "code": "PT062",
+    "id": "match_start_haze_wraith_convo03",
+    "turn": 1,
+    "who": "haze",
+    "original": "Cá entre nós, daremos conta deles rapidinho.",
+    "pt": "Nós duas juntas vamos dar conta deles rapidinho."
+  },
+  {
+    "code": "PT063",
+    "id": "match_start_kelvin_mirage_convo02",
+    "turn": 4,
+    "who": "mirage",
+    "original": "Você não vai. Se eu revelar esses detalhes, estaria traindo a confiança de Nashala.",
+    "pt": "Você não vai. Revelar esses detalhes seria trair a confiança de Nashala."
+  },
+  {
+    "code": "PT064",
+    "id": "match_start_lash_wraith_convo03",
+    "turn": 1,
+    "who": "lash",
+    "original": "Aperte o cinto, quatro-braços. O Chico vai te levar numa viagem só de ida rumo a vitória.",
+    "pt": "Aperte o cinto, quatro-braços. O Chico vai te levar numa viagem só de ida rumo à vitória."
+  },
+  {
+    "code": "PT065",
+    "id": "match_start_nano_haze_convo01",
+    "turn": 4,
+    "who": "haze",
+    "original": "Eu vou te matar antes do sol se por, então bater papo me parece um pouco inútil.",
+    "pt": "Eu vou te matar antes de o sol se pôr, então bater papo me parece um pouco inútil."
+  },
+  {
+    "code": "PT066",
+    "id": "match_start_necro_lash_convo03",
+    "turn": 3,
+    "who": "lash",
+    "original": "Se essa mão de lich vier de encrenca, é só avisar que eu chuto ela pra longe.",
+    "pt": "Se essa mão de lich te der trabalho, é só avisar que eu chuto ela pra longe."
+  },
+  {
+    "code": "PT067",
+    "id": "match_start_necro_wraith_convo03",
+    "turn": 2,
+    "who": "wraith",
+    "original": "Que eu matei ou o que os meus capangas mataram?",
+    "pt": "Que eu matei ou que os meus capangas mataram?"
+  },
+  {
+    "code": "PT068",
+    "id": "match_start_nurse_kelvin_convo02",
+    "turn": 1,
+    "who": "kelvin",
+    "original": "Cá entre nós, a morte não encontrará os nossos aliados hoje.",
+    "pt": "Com nós dois aqui, a morte não vai encontrar nossos aliados hoje."
+  },
+  {
+    "code": "PT069",
+    "id": "match_start_orion_synth_convo03",
+    "turn": 1,
+    "who": "pocket",
+    "original": "O arco é meio caricato um caçador, não acha?",
+    "pt": "O arco é meio caricato para um caçador, não acha?"
+  },
+  {
+    "code": "PT070",
+    "id": "match_start_priest_tengu_convo02",
+    "turn": 2,
+    "who": "venator",
+    "original": "Ah, não se preocupe, estou acostumado com a reconciliação com venadores.",
+    "pt": "Ah, não se preocupe. Já estou acostumado a ouvir confissões de venadores."
+  },
+  {
+    "code": "PT071",
+    "id": "match_start_punkgoat_hornet_convo01",
+    "turn": 2,
+    "who": "billy",
+    "original": "Eu desperto as pessoas. Eu enfrento o poder de frente. E que diabos você faz além de andar descalça pelo Central Park?",
+    "pt": "Eu desperto as pessoas. Digo umas verdades na cara de quem manda. E que diabos você faz além de andar descalça pelo Central Park?"
+  },
+  {
+    "code": "PT072",
+    "id": "match_start_ratking_punkgoat_convo02",
+    "turn": 3,
+    "who": "billy",
+    "original": "Conheço uma galera lá que não é de todo o mal. Se eu te ajudar, não quero que eles se machuquem.",
+    "pt": "Conheço uma galera lá que não é de todo má. Se eu te ajudar, não quero que eles se machuquem."
+  },
+  {
+    "code": "PT073",
+    "id": "match_start_unicorn_astro_convo01",
+    "turn": 3,
+    "who": "celeste",
+    "original": "Bom, se eu fosse você, aceitaria o elogio e pediria pra me pagar uma bebida mais tarde.",
+    "pt": "Bom, se eu fosse você, aceitaria o elogio e me ofereceria uma bebida mais tarde."
+  },
+  {
+    "code": "PT074",
+    "id": "match_start_unicorn_priest_convo02",
+    "turn": 1,
+    "who": "venator",
+    "original": "Você parece estar nervosa, milha filha.",
+    "pt": "Você parece estar nervosa, minha filha."
+  },
+  {
+    "code": "PT075",
+    "id": "match_start_vampirebat_synth_convo03",
+    "turn": 2,
+    "who": "mina",
+    "original": "Não sei. Será que vai ter climão trabalhar com alguém de quem você estava noiva e achou que havia morrido, mas na verdade fingiu a própria morte porque é uma pessoa horrível, que odeia o livre mercado e qualquer semblante de responsabilidade?",
+    "pt": "Não sei. Quanto climão dá trabalhar com a pessoa com quem você ia se casar e que você achava que tinha morrido, mas que na verdade fingiu a própria morte porque é horrível, odeia o livre mercado e qualquer coisa que lembre responsabilidade?"
+  },
+  {
+    "code": "PT076",
+    "id": "match_start_viper_tengu_convo02",
+    "turn": 6,
+    "who": "vyper",
+    "original": "Sim, de 13 acusações. O número verdadeiro é muito mais impressionante.",
+    "pt": "Sim, por 13 crimes. O número verdadeiro é muito mais impressionante."
+  },
+  {
+    "code": "PT077",
+    "id": "match_start_viper_wraith_convo02",
+    "turn": 1,
+    "who": "vyper",
+    "original": "Se sobrevivermos a isso e você precise contratar uma executora, conte comigo.",
+    "pt": "Se sobrevivermos a isso e você precisar contratar uma executora, conte comigo."
+  },
+  {
+    "code": "PT078",
+    "id": "match_start_werewolf_chrono_convo02",
+    "turn": 2,
+    "who": "paradox",
+    "original": "Nem pense em tentar colegar a recompensa pela minha cabeça.",
+    "pt": "Nem pense em tentar coletar a recompensa pela minha cabeça."
+  },
+  {
+    "code": "PT079",
+    "id": "match_start_werewolf_forge_convo01",
+    "turn": 1,
+    "who": "silver",
+    "original": "Tem alguma problema se a coisa ficar feia?",
+    "pt": "Tem algum problema se a coisa ficar feia?"
+  },
+  {
+    "code": "PT080",
+    "id": "match_start_yamato_bookworm_convo03",
+    "turn": 1,
+    "who": "paige",
+    "original": "Eu tenho tantas dúvidas sobre você e a sua família. Estaria disposta em sentar e conversar comigo algum dia?",
+    "pt": "Eu tenho tantas perguntas sobre você e sua família. Estaria disposta a sentar e conversar comigo algum dia?"
+  },
+  {
+    "code": "PT081",
+    "id": "match_start_artist_baba_convo01",
+    "turn": 2,
+    "who": "violet",
+    "original": "O que entregou?",
+    "pt": "O que me entregou?"
+  },
+  {
+    "code": "PT082",
+    "id": "match_start_artist_ratking_convo02",
+    "turn": 2,
+    "who": "violet",
+    "original": "O que entregou?",
+    "pt": "O que me entregou?"
+  },
+  {
+    "code": "PT083",
+    "id": "match_start_atlas_astro_convo03",
+    "turn": 4,
+    "who": "holliday",
+    "original": "Tente não pensar a respeito.",
+    "pt": "Tento não pensar nisso."
+  },
+  {
+    "code": "PT084",
+    "id": "match_start_atlas_mirage_convo02",
+    "turn": 4,
+    "who": "abrams",
+    "original": "Porque eu sou o único em que posso confiar em carregá-lo.",
+    "pt": "Porque só confio em mim pra cuidar dele."
+  },
+  {
+    "code": "PT085",
+    "id": "match_start_bebop_forge_convo02",
+    "turn": 1,
+    "who": "bebop",
+    "original": "O seu comprometimento com a ordem é impressionante, McGinnis.",
+    "pt": "É impressionante como você leva os explosivos a sério, McGinnis."
+  },
+  {
+    "code": "PT086",
+    "id": "match_start_bebop_shiv_convo01",
+    "turn": 2,
+    "who": "bebop",
+    "original": "Descobri que as lutas na arena são duas partes de violência e uma parte teatro. Você devia experimentar um dia, aposto que se daria bem.",
+    "pt": "Descobri que as lutas na arena são duas partes de violência e uma parte de teatro. Você devia experimentar um dia, aposto que se daria bem."
+  },
+  {
+    "code": "PT087",
+    "id": "match_start_bebop_tengu_convo03",
+    "turn": 1,
+    "who": "ivy",
+    "original": "Você e a Srta. Shelly deveriam vir jantar na casa dos Arroyos um dia desses, aposto que se dariam muito bem.",
+    "pt": "Você e a Srta. Shelly deveriam vir jantar na casa dos Arroyo um dia desses, aposto que se dariam muito bem."
+  },
+  {
+    "code": "PT088",
+    "id": "match_start_deadpack_frank_convo02",
+    "turn": 2,
+    "who": "danny",
+    "original": "Maximilian Fairfax fez de mim o homem que sou hoje.",
+    "pt": "Maximillian Fairfax fez de mim o homem que sou hoje."
+  },
+  {
+    "code": "PT089",
+    "id": "match_start_drifter_dynamo_convo01",
+    "turn": 1,
+    "who": "drifter",
+    "original": "Vejo que o senhor comprou uma aliança, Professor.",
+    "pt": "Vejo que o senhor usa aliança, professor."
+  },
+  {
+    "code": "PT090",
+    "id": "match_start_drifter_dynamo_convo02",
+    "turn": 2,
+    "who": "drifter",
+    "original": "Não se preocupe em eu não aproveitar oportunidades… Tem poucas coisas que eu gosto mais do que uma vítima indefesa.",
+    "pt": "Pode deixar que eu aproveito a oportunidade, professor… Poucas coisas me agradam mais do que uma vítima indefesa."
+  },
+  {
+    "code": "PT091",
+    "id": "match_start_drifter_hornet_convo01",
+    "turn": 1,
+    "who": "drifter",
+    "original": "Por que se limitar aos amigos da humanidade? Há muitas pessoas que merecem morrer.",
+    "pt": "Por que se limitar aos Amigos da Humanidade? Há muitas pessoas que merecem morrer."
+  },
+  {
+    "code": "PT092",
+    "id": "match_start_dynamo_kelvin_convo03",
+    "turn": 2,
+    "who": "dynamo",
+    "original": "Bem. Faremos bodas em breve.",
+    "pt": "Bem. Nosso aniversário de casamento está chegando."
+  },
+  {
+    "code": "PT093",
+    "id": "match_start_fencer_dynamo_convo02",
+    "turn": 4,
+    "who": "dynamo",
+    "original": "Nossa, que surpresa agradável. A maioria dos adolescentes que eu conheci acha que sabem tudo.",
+    "pt": "Nossa, que surpresa agradável. A maioria dos adolescentes que conheci acha que sabe tudo."
+  },
+  {
+    "code": "PT094",
+    "id": "match_start_fencer_necro_convo03",
+    "turn": 4,
+    "who": "apollo",
+    "original": "É um lance cultural. Não tem um termo em português para alguém com o poder de governador e general como temos em Ixia.",
+    "pt": "É um lance cultural. Em inglês não tem um termo pra alguém com o poder de um governador e de um general como temos em Ixia."
+  },
+  {
+    "code": "PT095",
+    "id": "match_start_forge_mirage_convo03",
+    "turn": 1,
+    "who": "mirage",
+    "original": "Como é Maximilian Fairfax?",
+    "pt": "Como é Maximillian Fairfax?"
+  },
+  {
+    "code": "PT096",
+    "id": "match_start_frank_gigawatt_convo03",
+    "turn": 2,
+    "who": "seven",
+    "original": "Ah, então o Estado tentou destruir a sua alma da existência?",
+    "pt": "Ah, então o Estado tentou apagar a sua alma da existência?"
+  },
+  {
+    "code": "PT097",
+    "id": "match_start_ghost_shiv_convo02",
+    "turn": 2,
+    "who": "shiv",
+    "original": "Não muito tempo.",
+    "pt": "Faz pouco tempo."
+  },
+  {
+    "code": "PT098",
+    "id": "match_start_nano_orion_convo03",
+    "turn": 1,
+    "who": "calico",
+    "original": "Podemos terminar essa palestrinha?",
+    "pt": "Podemos acabar logo com essa palestrinha?"
+  },
+  {
+    "code": "PT099",
+    "id": "match_start_necro_astro_convo02",
+    "turn": 1,
+    "who": "holliday",
+    "original": "Quando o ritual começar, vá encontrar um parquinho para refletir.",
+    "pt": "Quando o ritual começar, vai achar um parquinho pra ficar de cara fechada."
+  },
+  {
+    "code": "PT100",
+    "id": "match_start_necro_ghost_convo01",
+    "turn": 6,
+    "who": "geist",
+    "original": "\"Stille\". Mas sim, também é um dos meus favoritos.",
+    "pt": "[corrigindo a pronúncia] “Stille”. Mas sim, também é um dos meus favoritos."
+  },
+  {
+    "code": "PT101",
+    "id": "match_start_nurse_kelvin_convo02",
+    "turn": 2,
+    "who": "harrow",
+    "original": "Estou aqui, a morte nunca os encontraria.",
+    "pt": "Comigo aqui, a morte já não ia encontrá-los mesmo."
+  },
+  {
+    "code": "PT102",
+    "id": "match_start_orion_chrono_convo02",
+    "turn": 1,
+    "who": "paradox",
+    "original": "Eu adoraria ver o interior da Mansão Manor.",
+    "pt": "Eu adoraria ver a mansão por dentro."
+  },
+  {
+    "code": "PT103",
+    "id": "match_start_priest_krill_convo02",
+    "turn": 4,
+    "who": "venator",
+    "original": "Você sabe das antiguidades.",
+    "pt": "Você entende de antiguidades."
+  },
+  {
+    "code": "PT104",
+    "id": "match_start_ratking_gigawatt_convo01",
+    "turn": 3,
+    "who": "seven",
+    "original": "O governo federal não vai simplesmente ceder a um inimigo interno.",
+    "pt": "O governo dos EUA não vai simplesmente ceder uma ilha a um inimigo doméstico."
+  },
+  {
+    "code": "PT105",
+    "id": "match_start_tengu_chrono_convo03",
+    "turn": 3,
+    "who": "paradox",
+    "original": "Achei que você vivia com os Arroyos?",
+    "pt": "Achei que você vivia com os Arroyo?"
+  },
+  {
+    "code": "PT106",
+    "id": "match_start_tengu_ghost_convo02",
+    "turn": 3,
+    "who": "ivy",
+    "original": "Mas o seu sotaque é de francês.",
+    "pt": "Mas o seu sotaque é francês."
+  },
+  {
+    "code": "PT107",
+    "id": "match_start_tengu_hornet_convo01",
+    "turn": 2,
+    "who": "vindicta",
+    "original": "Juntas?",
+    "pt": "Não tem essa de “juntas”."
+  },
+  {
+    "code": "PT108",
+    "id": "match_start_tengu_hornet_convo03",
+    "turn": 4,
+    "who": "vindicta",
+    "original": "Que você saiba. Por agora. Hera, alguns confundem a sua ingenuidade com charme, mas acredite em mim quando digo que é perigoso. E se você não ficar esperta logo, alguém que você ama vai se machucar. Nem todo mundo merece a redenção, e muitos menos a conseguem.",
+    "pt": "Que você saiba. Por enquanto. Hera, alguns confundem a sua ingenuidade com charme, mas acredite quando digo que isso é perigoso. E se você não ficar esperta logo, alguém que você ama vai se machucar. Nem todo mundo merece redenção, e menos gente ainda é capaz de se redimir."
+  },
+  {
+    "code": "PT109",
+    "id": "match_start_tengu_inferno_convo02",
+    "turn": 3,
+    "who": "ivy",
+    "original": "Os Arroyos estão bem. Isto… é para mim.",
+    "pt": "Os Arroyo estão bem. Isto… é para mim."
+  },
+  {
+    "code": "PT110",
+    "id": "match_start_tengu_inferno_convo03",
+    "turn": 3,
+    "who": "ivy",
+    "original": "Eu quero.",
+    "pt": "Eu queria confiar."
+  },
+  {
+    "code": "PT111",
+    "id": "match_start_unicorn_necro_convo01",
+    "turn": 4,
+    "who": "celeste",
+    "original": "Há o que, seis meses?",
+    "pt": "Faz o quê, seis meses que deixou de ter?"
+  },
+  {
+    "code": "PT112",
+    "id": "match_start_vampirebat_bebop_convo03",
+    "turn": 3,
+    "who": "mina",
+    "original": "Por que você é um robô australiano ou algo assim?",
+    "pt": "Porque você é um robô australiano ou algo assim?"
+  },
+  {
+    "code": "PT113",
+    "id": "match_start_viper_tengu_convo03",
+    "turn": 1,
+    "who": "vyper",
+    "original": "Ora, é o bichinho de estimação leal dos Arroyos.",
+    "pt": "Ora, é o bichinho de estimação leal dos Arroyo."
+  },
+  {
+    "code": "PT114",
+    "id": "match_start_werewolf_atlas_convo01",
+    "turn": 2,
+    "who": "abrams",
+    "original": "Digo o mesmo, Laila.",
+    "pt": "Digo o mesmo, Lilah."
+  },
+  {
+    "code": "PT115",
+    "id": "match_start_werewolf_chrono_convo02",
+    "turn": 3,
+    "who": "silver",
+    "original": "Querida, se eu quisesse te arrastar pro tribunal, acho que não teria muito o que fazer a respeito, então que tal você se comportar, em vez de me dar novas ideias?",
+    "pt": "Querida, se eu quisesse te arrastar pro tribunal, você não ia poder fazer muita coisa pra impedir. Então que tal se comportar em vez de me dar ideias?"
+  },
+  {
+    "code": "PT116",
+    "id": "match_start_werewolf_viper_convo03",
+    "turn": 3,
+    "who": "vyper",
+    "original": "É verdade. Quando eu tava presa, fiquei super preocupada que ia morrer de cirrose antes que eu pudesse te esfaquear até a morte, mas parece que os Patronos fazem milagres.",
+    "pt": "É verdade. Quando eu tava presa, fiquei super preocupada que você fosse morrer de cirrose antes que eu pudesse te esfaquear até a morte, mas parece que os Patronos fazem milagres."
+  },
+  {
+    "code": "PT117",
+    "id": "match_start_yamato_frank_convo01",
+    "turn": 5,
+    "who": "yamato",
+    "original": "Você não deveria ser.",
+    "pt": "Você não deveria existir."
+  },
+  {
+    "code": "PT118",
+    "id": "match_start_yamato_lash_convo02",
+    "turn": 2,
+    "who": "lash",
+    "original": "O que entregou? A estatura de um deus grego?",
+    "pt": "O que me entregou? A estatura de um deus grego?"
+  },
+  {
+    "code": "PT119",
+    "id": "match_start_yamato_orion_convo01",
+    "turn": 3,
+    "who": "talon",
+    "original": "É bom que nos entendemos.",
+    "pt": "Que bom que a gente se entende."
+  }
+]
